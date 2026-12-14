@@ -1,0 +1,6 @@
+data/
+*.bdf
+*.edf
+__pycache__/
+.ipynb_checkpoints/
+.venv/
