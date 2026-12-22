@@ -5,6 +5,14 @@
 > Team 27 — Clarisa, Volodya, Ilyass and **Selima Klibi** · Mentor: Domenico
 > This repository presents **my part** of the project, which we pitched to an expert jury (neuroscience, AI, industry) at the final on 14 December 2026. The full team code lives in the team repository (private).
 
+## ⚡ At a glance
+
+- **Problem:** can body signals (brain, heart, breathing, skin) predict the emotion people report, beyond what the video itself explains?
+- **My role:** data analysis of 27,000+ real trials (rating reliability, variance decomposition) and multimodal signal fusion (stacked ridge models, cross-validation on unseen participants, bootstrap CIs).
+- **Key result:** ratings are noisy (test-retest r = 0.34), and combining signals does not beat the best single one (p = 0.118): each signal is independent but weak. **Better data matters more than better models here.**
+
+**Skills:** `Python` `pandas` `NumPy` `SciPy` `scikit-learn` `matplotlib` `Jupyter` `statistics` `cross-validation` `bootstrap` `mutual information` `Git/GitHub` `scientific communication`
+
 ---
 
 ## The project in one minute
@@ -97,11 +105,15 @@ results/              result tables (CSV)
 docs/                 my 4-page scientific summary (PDF)
 ```
 
-**Reproducing:** the notebooks and scripts run inside the team repository (they use its shared loaders `labels.py`, `section10/combine.py`, `section10/ridge.py`, `section10/crowd.py`) and need access to the HABS dataset, which is gated and cannot be redistributed. **No data is included here.**
+## How to run
 
-## Methods & tools
+The notebooks are saved **with their outputs** (tables and figures), so you can read every result directly on GitHub.
 
-Python · pandas · NumPy · scikit-learn · SciPy · matplotlib · Jupyter · Git/GitHub (branches, pull requests) · ridge regression & stacking · participant-grouped cross-validation · bootstrap confidence intervals · Gaussian-copula mutual information · GPU jobs (team pipeline)
+To rerun them:
+```bash
+pip install -r requirements.txt
+```
+The notebooks and scripts run inside the team repository (they use its shared loaders `labels.py`, `section10/combine.py`, `section10/ridge.py`, `section10/crowd.py`) and need access to the HABS dataset on Hugging Face, which is gated and cannot be redistributed. **No data is included here.**
 
 ## Limitations
 
