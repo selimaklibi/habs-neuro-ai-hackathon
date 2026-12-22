@@ -1,9 +1,9 @@
 # 🧠 Can the body read our emotions?
 
-**HABS × Université Paris-Saclay Neuro-AI Hackathon 2026 · 🏆 Finalist (top 10 teams)**
+**HABS × Université Paris-Saclay Neuro-AI Hackathon 2026 · 🏆 Finalist (top 10 out of 35 teams)**
 
 > Team 27 — Clarisa, Volodya, Ilyass and **Selima Klibi** · Mentor: Domenico
-> This repository presents **my part** of the project. The full team code lives in the team repository (private).
+> This repository presents **my part** of the project, which we pitched to an expert jury (neuroscience, AI, industry) at the final on 14 December 2026. The full team code lives in the team repository (private).
 
 ---
 
